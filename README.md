@@ -1,3 +1,4 @@
+Kerrick was here
 <p align="center">
   <a href="https://opencode.ai">
     <picture>
